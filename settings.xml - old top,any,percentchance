@@ -1,0 +1,86 @@
+<tacoTown>
+
+	<!--	This mod will techinally work server side only, however clients will not see red fog or hear bloodmoon music, only zombies rushing them 
+			It is highly recommended to have the mod installed both server&client side  
+	-->
+
+	<!--  Randomize Bloodmoon? bool - true/false  -->
+		<!--  This enables/disables the entire mod  -->
+		<isBloodMoonRandom>false</isBloodMoonRandom>
+
+	<!--  Disable vanilla bloodmoon settings? bool - true/false  -->
+		<!--  This enables/disables vanilla bloodmoons i.e., 7th day bloodmoons -->
+		<!--  This does nothing right now, need more logic to use -->
+		<isBloodMoonVanillaOverride>false</isBloodMoonVanillaOverride>
+
+	<!--  Minimum day to start random hordes after new game started. int  -->
+		<!--  This will delay random hordes until after specfified day to allow vanilla start to game -->
+		<bloodMoonStartDay>7</bloodMoonStartDay>
+
+	<!--  Chance of bloodmoon per bloodMoonStartOption? int, max 100, 5 = 5% chance  -->
+		<!--  >= 1, cant be below 1%  -->
+		<bloodMoonChance>5</bloodMoonChance>
+
+	<!--  Top of the Hour, or anytime. str - Top/Any  -->
+		<!--  This controls wheather bloodmoons can only start at the top of each hour(a little bit more predictable) or any minute of the day(completely random)  -->
+		<bloodMoonStartOption>Top</bloodMoonStartOption>
+
+
+	<!--  Warning time ingame minutes. int, 60 = 1 ingame hour warning. 0 to disable warning  -->
+		<!--  Announces a warning to all players before next bloodmoon -->
+		<bloodMoonWarningMinutes>60</bloodMoonWarningMinutes>
+	
+
+	<!-- DURATION -->
+		<!--  Random BloodMoon duration minimum ingame hours. float  -->
+			<!--  The minimum amount of time a BloodMoon can possibly last. You can set this to 0.5, 0.1, 1.5 etc -->
+			<bloodMoonDurationMin>1.0</bloodMoonDurationMin>
+
+		<!--  Random BloodMoon frequency maximum ingame hours. float  -->
+			<!--  The minimum amount of time a BloodMoon can possibly last. You can set this to 0.5, 0.1, 1.5 etc -->
+			<bloodMoonDurationMax>6.0</bloodMoonDurationMax>
+
+
+	<!-- FREQUENCY -->
+		<!--  Random BloodMoon frequency minimum ingame hours. int  -->
+			<!--  The minimum amount of hours that has to pass in game after the last bloodmoon before another one could possible start. This value CAN exceed 24 -->
+			<bloodMoonFrequencyGraceMin>6</bloodMoonFrequencyGraceMin>
+
+		<!--  Random BloodMoon frequency maximum ingame hours. int  -->
+			<!--  The maximum amount of hours that has to pass in game after the last bloodmoon before another one could possible start. This value CAN exceed 24 -->
+			<bloodMoonFrequencyGraceMax>12</bloodMoonFrequencyGraceMax>
+
+
+	<!-- LIMITS-->
+		<!--  Limits maximum number bloodmoons that are possible per day. int, 0 to disable  -->
+			<!--  This impossed additinal limits on randomness  -->
+			<bloodMoonLimitPerDay>1</bloodMoonLimitPerDay>
+
+		<!--  Limits maximum number bloodmoons that are possible per week. int, 0 to disable  -->
+			<!--  This impossed additinal limits on randomness  -->
+			<bloodMoonLimitPerWeek>7</bloodMoonLimitPerWeek>
+
+
+	<!-- MESSAGES -->
+		<!--  BloodMoon start message. str  -->
+			<bloodMoonStartMessage>BloodMoon has started!</bloodMoonStartMessage>
+
+		<!--  BloodMoon end message. str  -->
+			<bloodMoonEndMessage>BloodMoon has ended!</bloodMoonEndMessage>
+
+
+	<!--  List of player names able to use in game chat commands to change settings. List<string> - Comma seperated list, CAN be single player name  -->
+		<!-- Example of proper list of player names:
+				<allowedPlayerNames>McTaco,GlitchyHopkins,Taped Crusaider</allowedPlayerNames>
+					OR
+				<allowedPlayerNames>McTaco</allowedPlayerNames> 
+			reboot required to initialize changes to this setting
+		-->
+		<allowedPlayerNames>McTaco,GlitchyHopkins,Taped Crusaider</allowedPlayerNames>
+
+
+	<!--  debug, dont use. bool - false  -->
+		<bloodMoonChaosDebug>true</bloodMoonChaosDebug>
+
+	<!-- https://i.imgur.com/DQRZpvF.gif -->
+</tacoTown>

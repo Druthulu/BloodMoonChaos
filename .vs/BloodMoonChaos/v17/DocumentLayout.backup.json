@@ -1,0 +1,111 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\BloodMoonChaos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{101E72AF-B9CC-44EE-BD6E-62EE4A3DBFBA}|BloodMoonChaos.csproj|c:\\users\\user\\desktop\\bloodmoonchaos\\bloodmoonchaoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{101E72AF-B9CC-44EE-BD6E-62EE4A3DBFBA}|BloodMoonChaos.csproj|solutionrelative:bloodmoonchaoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{101E72AF-B9CC-44EE-BD6E-62EE4A3DBFBA}|BloodMoonChaos.csproj|C:\\Users\\User\\Desktop\\BloodMoonChaos\\bloodmoonchaosclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{101E72AF-B9CC-44EE-BD6E-62EE4A3DBFBA}|BloodMoonChaos.csproj|solutionrelative:bloodmoonchaosclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{101E72AF-B9CC-44EE-BD6E-62EE4A3DBFBA}|BloodMoonChaos.csproj|C:\\Users\\User\\Desktop\\BloodMoonChaos\\netpkgbmc_settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{101E72AF-B9CC-44EE-BD6E-62EE4A3DBFBA}|BloodMoonChaos.csproj|solutionrelative:netpkgbmc_settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{101E72AF-B9CC-44EE-BD6E-62EE4A3DBFBA}|BloodMoonChaos.csproj|c:\\users\\user\\desktop\\bloodmoonchaos\\bloodmoonchaoscounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{101E72AF-B9CC-44EE-BD6E-62EE4A3DBFBA}|BloodMoonChaos.csproj|solutionrelative:bloodmoonchaoscounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{101E72AF-B9CC-44EE-BD6E-62EE4A3DBFBA}|BloodMoonChaos.csproj|C:\\Users\\User\\Desktop\\BloodMoonChaos\\bloodmoonchaos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{101E72AF-B9CC-44EE-BD6E-62EE4A3DBFBA}|BloodMoonChaos.csproj|solutionrelative:bloodmoonchaos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 186,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BloodMoonChaos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\BloodMoonChaos\\BloodMoonChaos.cs",
+              "RelativeDocumentMoniker": "BloodMoonChaos.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\BloodMoonChaos\\BloodMoonChaos.cs",
+              "RelativeToolTip": "BloodMoonChaos.cs",
+              "ViewState": "AgIAAKEBAAAAAAAAAAAmwAwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T20:21:08.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BloodMoonChaosController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\BloodMoonChaos\\BloodMoonChaosController.cs",
+              "RelativeDocumentMoniker": "BloodMoonChaosController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\BloodMoonChaos\\BloodMoonChaosController.cs*",
+              "RelativeToolTip": "BloodMoonChaosController.cs*",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAwwPwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T20:16:06.709Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 226,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BloodMoonChaosCounts.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\BloodMoonChaos\\BloodMoonChaosCounts.cs",
+              "RelativeDocumentMoniker": "BloodMoonChaosCounts.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\BloodMoonChaos\\BloodMoonChaosCounts.cs",
+              "RelativeToolTip": "BloodMoonChaosCounts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T05:55:39.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BloodMoonChaosClient.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\BloodMoonChaos\\BloodMoonChaosClient.cs",
+              "RelativeDocumentMoniker": "BloodMoonChaosClient.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\BloodMoonChaos\\BloodMoonChaosClient.cs",
+              "RelativeToolTip": "BloodMoonChaosClient.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAIwLwAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T19:01:48.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NetPkgBMC_Settings.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\BloodMoonChaos\\NetPkgBMC_Settings.cs",
+              "RelativeDocumentMoniker": "NetPkgBMC_Settings.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\BloodMoonChaos\\NetPkgBMC_Settings.cs",
+              "RelativeToolTip": "NetPkgBMC_Settings.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAiwGkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T21:40:34.542Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

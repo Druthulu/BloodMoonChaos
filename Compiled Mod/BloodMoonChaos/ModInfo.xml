@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xml>
+	<Name value="BloodMoonChaos" />
+  <DisplayName value="BloodMoon Chaos" />
+  <Description value="Random bloodmoons of any selected length. Configurable from settings.xml and in game chat. Optional warning. Limits. etc." />
+	<Author value="McTaco" />
+	<Version value="2.2.1.0" />
+</xml>
